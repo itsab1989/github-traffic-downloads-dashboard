@@ -7,7 +7,7 @@ https://itsab1989.github.io/github-traffic-downloads-dashboard/
 
 This dashboard tracks historical traffic data (clones, views, and release downloads) for GitHub repositories.
 
-**Last Updated:** 2026-12-04T09:01:58.821519Z
+**Last Updated:** 2026-12-04T18:10:12.580036Z
 
 ## 📋 How Metrics Are Calculated
 
@@ -97,7 +97,7 @@ Quick navigation to repository statistics:
 
 # ChromIQ
 
-![downloads incl. Homebrew](https://img.shields.io/badge/downloads%20incl.%20Homebrew-12048-212121) ![clones](https://img.shields.io/badge/clones-40846-2196F3) ![views](https://img.shields.io/badge/views-11728-4CAF50) ![releases](https://img.shields.io/badge/releases-993-6f42c1) ![latest stable v4.3.90](https://img.shields.io/badge/latest%20stable%20v4.3.90-8-212121 "Downloads of the latest stable release, all platforms incl. Homebrew") ![latest beta v4.3.10-beta.1](https://img.shields.io/badge/latest%20beta%20v4.3.10--beta.1-14-757575 "Downloads of the latest beta release, all platforms incl. Homebrew")
+![downloads incl. Homebrew](https://img.shields.io/badge/downloads%20incl.%20Homebrew-12054-212121) ![clones](https://img.shields.io/badge/clones-40846-2196F3) ![views](https://img.shields.io/badge/views-11728-4CAF50) ![releases](https://img.shields.io/badge/releases-993-6f42c1) ![latest stable v4.3.90](https://img.shields.io/badge/latest%20stable%20v4.3.90-14-212121 "Downloads of the latest stable release, all platforms incl. Homebrew") ![latest beta v4.3.10-beta.1](https://img.shields.io/badge/latest%20beta%20v4.3.10--beta.1-14-757575 "Downloads of the latest beta release, all platforms incl. Homebrew")
 
 *Tracking since **2026-05-02** (216 active days). Where the 90-day and Lifetime columns match the 30-day column, it is because only ~216 days have been tracked so far.*
 
@@ -107,7 +107,7 @@ Quick navigation to repository statistics:
 |--------|-----------|-----------|--------|
 | Clones | 1189 | 790 | ▲ +50.5% |
 | Views | 438 | 401 | ▲ +9.2% |
-| Downloads | 334 | 338 | ▼ -1.2% |
+| Downloads | 340 | 338 | ▲ +0.6% |
 
 ### 🗅️ Clones
 
@@ -149,7 +149,7 @@ Quick navigation to repository statistics:
 |--------|-------|--------------------------|
 | 👀 Unique visitors | 917 | — |
 | 🗅️ Unique cloners | 668 | 72.8% |
-| 📥 Downloads | 1576 | 171.9% |
+| 📥 Downloads | 1582 | 172.5% |
 
 ### 📞 Referrers
 
@@ -190,11 +190,11 @@ Quick navigation to repository statistics:
 
 | Platform | Last 30 Days | Last 90 Days | Lifetime |
 |----------|-----------|-----------|----------|
-| 🪟 Windows | 528 | 2930 | 3677 |
-| 🍎 macOS | 395 | 3710 | 5484 |
+| 🪟 Windows | 530 | 2932 | 3679 |
+| 🍎 macOS | 398 | 3713 | 5487 |
 | 🐧 Linux | 337 | 2205 | 2355 |
-| 🍺 Homebrew | 316 | 532 | 532 |
-| **All downloads (incl. Homebrew)** | **1576** | **9377** | **12048** |
+| 🍺 Homebrew | 317 | 533 | 533 |
+| **All downloads (incl. Homebrew)** | **1582** | **9383** | **12054** |
 
 *ℹ️ Not counted above: 191 lifetime downloads of other release files (demo projects, screenshots, checksums), which are not the app.*
 
@@ -202,11 +202,11 @@ Quick navigation to repository statistics:
 
 | Window | Channel | All downloads (incl. Homebrew) | 🪟 Windows | 🍎 macOS | 🐧 Linux | 🍺 Homebrew |
 |--------|---------|--------------------------------|---------|-------|-------|----------|
-| 30 days | all | **1576** | 528 | 395 | 337 | 316 |
-| 30 days | stable | **1465** | 527 | 393 | 229 | 316 |
+| 30 days | all | **1582** | 530 | 398 | 337 | 317 |
+| 30 days | stable | **1471** | 529 | 396 | 229 | 317 |
 | 30 days | beta | **111** | 1 | 2 | 108 | 0 |
-| 90 days | all | **9377** | 2930 | 3710 | 2205 | 532 |
-| 90 days | stable | **4307** | 1506 | 1536 | 784 | 481 |
+| 90 days | all | **9383** | 2932 | 3713 | 2205 | 533 |
+| 90 days | stable | **4313** | 1508 | 1539 | 784 | 482 |
 | 90 days | beta | **5115** | 1436 | 2208 | 1421 | 51 |
 
 *Per-day downloads are the difference between two daily readings of GitHub's lifetime counters, available from **2026-05-25** on; the stable/beta split from **2026-05-25**. What these numbers can and cannot tell:*
@@ -218,14 +218,14 @@ Quick navigation to repository statistics:
 - *Homebrew counts installs and upgrades made with brew (each fetches its own copy of the Mac file). They are not counted again under macOS, and the "All downloads (incl. Homebrew)" figures include them. For ChromIQ the copies start with 4.3.3-beta.17: brew installs of earlier versions fetched the normal file and count under macOS.*
 - *Clones of the source code are not downloads and are not counted here.*
 
-🆕 **Latest Release:** `v4.3.90` - **8** downloads (published 2026-12-04)
+🆕 **Latest Release:** `v4.3.90` - **14** downloads (published 2026-12-04)
 
 <details>
 <summary><strong>📦 Per-version downloads</strong> (993 releases - click to expand)</summary>
 
 | Release | 🪟 Windows | 🍎 macOS | 🐧 Linux | 🍺 Homebrew | Total |
 |---------|-----------|----------|----------|----------|-------|
-| v4.3.90 | 3 | 1 | 2 | 2 | **8** |
+| v4.3.90 | 5 | 4 | 2 | 3 | **14** |
 | v4.3.89 | 6 | 5 | 2 | 3 | **16** |
 | v4.3.88 | 19 | 9 | 4 | 6 | **38** |
 | v4.3.87 | 7 | 8 | 3 | 2 | **20** |
@@ -1227,10 +1227,10 @@ Quick navigation to repository statistics:
 
 | Platform | arm64 | x86_64 | universal | Total |
 |----------|-------|-------|-------|-------|
-| 🪟 Windows | 1150 | 2527 | 0 | **3677** |
-| 🍎 macOS | 2611 | 1420 | 1453 | **5484** |
+| 🪟 Windows | 1150 | 2529 | 0 | **3679** |
+| 🍎 macOS | 2614 | 1420 | 1453 | **5487** |
 | 🐧 Linux | 1079 | 1276 | 0 | **2355** |
-| 🍺 Homebrew | 381 | 151 | 0 | **532** |
+| 🍺 Homebrew | 382 | 151 | 0 | **533** |
 
 *💡 Low-volume builds (<2% of lifetime downloads), candidates to stop shipping: 🍺 Homebrew x86_64 (151, 1.3%).*
 
@@ -1255,7 +1255,7 @@ Quick navigation to repository statistics:
 
 | Release | Published | Age | 🪟 | 🍎 | 🐧 | 🍺 | All downloads (incl. Homebrew) |
 |---------|-----------|-----|----|----|----|----|------------------------------|
-| v4.3.90 | 2026-12-04 | 1d | 3 | 1 | 2 | 2 | **8** |
+| v4.3.90 | 2026-12-04 | 1d | 5 | 4 | 2 | 3 | **14** |
 | v4.3.89 | 2026-12-03 | 2d | 6 | 5 | 2 | 3 | **16** |
 | v4.3.88 | 2026-12-02 | 3d | 19 | 9 | 4 | 6 | **38** |
 | v4.3.87 | 2026-12-02 | 3d | 7 | 8 | 3 | 2 | **20** |
@@ -1715,15 +1715,15 @@ Quick navigation to repository statistics:
 
 # github-traffic-downloads-dashboard
 
-![downloads](https://img.shields.io/badge/downloads-0-212121) ![clones](https://img.shields.io/badge/clones-9909-2196F3) ![views](https://img.shields.io/badge/views-44-4CAF50) ![releases](https://img.shields.io/badge/releases-0-6f42c1)
+![downloads](https://img.shields.io/badge/downloads-0-212121) ![clones](https://img.shields.io/badge/clones-9912-2196F3) ![views](https://img.shields.io/badge/views-44-4CAF50) ![releases](https://img.shields.io/badge/releases-0-6f42c1)
 
-*Tracking since **2026-07-30** (126 active days). Where the 90-day and Lifetime columns match the 30-day column, it is because only ~126 days have been tracked so far.*
+*Tracking since **2026-07-30** (127 active days). Where the 90-day and Lifetime columns match the 30-day column, it is because only ~127 days have been tracked so far.*
 
 **This week vs last week:**
 
 | Metric | This week | Last week | Change |
 |--------|-----------|-----------|--------|
-| Clones | 101 | 231 | ▼ -56.3% |
+| Clones | 104 | 231 | ▼ -55.0% |
 | Views | 1 | 0 | — |
 | Downloads | 0 | 0 | — |
 
@@ -1733,9 +1733,9 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 801 | 353 |
-| Last 90 Days | 3299 | 1371 |
-| Lifetime | 9909 | 5486 |
+| Last 30 Days | 804 | 355 |
+| Last 90 Days | 3302 | 1373 |
+| Lifetime | 9912 | 5488 |
 
 ### 📄 Repeat vs New Clones
 
@@ -1745,9 +1745,9 @@ Quick navigation to repository statistics:
 
 | Period | Total Clones | Unique Clones | Repeat Clones | Repeat % |
 |--------|--------------|----------------|----------------|----------|
-| Last 30 Days | 801 | 353 | 448 | 55.9% |
-| Last 90 Days | 3299 | 1371 | 1928 | 58.4% |
-| Lifetime | 9909 | 5486 | 4423 | 44.6% |
+| Last 30 Days | 804 | 355 | 449 | 55.8% |
+| Last 90 Days | 3302 | 1373 | 1929 | 58.4% |
+| Lifetime | 9912 | 5488 | 4424 | 44.6% |
 
 ### 👀 Views
 
@@ -1766,7 +1766,7 @@ Quick navigation to repository statistics:
 | Action | Count | Ratio to unique visitors |
 |--------|-------|--------------------------|
 | 👀 Unique visitors | 5 | — |
-| 🗅️ Unique cloners | 353 | 7060.0% |
+| 🗅️ Unique cloners | 355 | 7100.0% |
 | 📥 Downloads | 0 | 0.0% |
 
 ### 📞 Referrers
@@ -1955,7 +1955,7 @@ Quick navigation to repository statistics:
 
 # MacReplica
 
-![downloads](https://img.shields.io/badge/downloads-79-212121) ![clones](https://img.shields.io/badge/clones-2288-2196F3) ![views](https://img.shields.io/badge/views-152-4CAF50) ![releases](https://img.shields.io/badge/releases-25-6f42c1) ![latest stable v1.1.16](https://img.shields.io/badge/latest%20stable%20v1.1.16-3-212121 "Downloads of the latest stable release, all platforms incl. Homebrew")
+![downloads](https://img.shields.io/badge/downloads-82-212121) ![clones](https://img.shields.io/badge/clones-2288-2196F3) ![views](https://img.shields.io/badge/views-152-4CAF50) ![releases](https://img.shields.io/badge/releases-25-6f42c1) ![latest stable v1.1.16](https://img.shields.io/badge/latest%20stable%20v1.1.16-4-212121 "Downloads of the latest stable release, all platforms incl. Homebrew")
 
 *Tracking since **2026-10-02** (63 active days). Where the 90-day and Lifetime columns match the 30-day column, it is because only ~63 days have been tracked so far.*
 
@@ -1965,7 +1965,7 @@ Quick navigation to repository statistics:
 |--------|-----------|-----------|--------|
 | Clones | 30 | 52 | ▼ -42.3% |
 | Views | 0 | 0 | — |
-| Downloads | 1 | 0 | — |
+| Downloads | 4 | 0 | — |
 
 ### 🗅️ Clones
 
@@ -2007,7 +2007,7 @@ Quick navigation to repository statistics:
 |--------|-------|--------------------------|
 | 👀 Unique visitors | 2 | — |
 | 🗅️ Unique cloners | 60 | 3000.0% |
-| 📥 Downloads | 2 | 100.0% |
+| 📥 Downloads | 5 | 250.0% |
 
 ### 📞 Referrers
 
@@ -2038,9 +2038,9 @@ Quick navigation to repository statistics:
 | Platform | Last 30 Days | Last 90 Days | Lifetime |
 |----------|-----------|-----------|----------|
 | 🪟 Windows | 0 | 0 | 0 |
-| 🍎 macOS | 2 | 65 | 79 |
+| 🍎 macOS | 5 | 68 | 82 |
 | 🐧 Linux | 0 | 0 | 0 |
-| **All downloads (incl. Homebrew)** | **2** | **65** | **79** |
+| **All downloads (incl. Homebrew)** | **5** | **68** | **82** |
 
 *ℹ️ Not counted above: 33 lifetime downloads of other release files (demo projects, screenshots, checksums), which are not the app.*
 
@@ -2048,11 +2048,11 @@ Quick navigation to repository statistics:
 
 | Window | Channel | All downloads (incl. Homebrew) | 🪟 Windows | 🍎 macOS | 🐧 Linux | 🍺 Homebrew |
 |--------|---------|--------------------------------|---------|-------|-------|----------|
-| 30 days | all | **2** | 0 | 2 | 0 | 0 |
-| 30 days | stable | **2** | 0 | 2 | 0 | 0 |
+| 30 days | all | **5** | 0 | 5 | 0 | 0 |
+| 30 days | stable | **5** | 0 | 5 | 0 | 0 |
 | 30 days | beta | **0** | 0 | 0 | 0 | 0 |
-| 90 days (56 days tracked) | all | **65** | 0 | 65 | 0 | 0 |
-| 90 days | stable | **65** | 0 | 65 | 0 | 0 |
+| 90 days (56 days tracked) | all | **68** | 0 | 68 | 0 | 0 |
+| 90 days | stable | **68** | 0 | 68 | 0 | 0 |
 | 90 days | beta | **0** | 0 | 0 | 0 | 0 |
 
 *Per-day downloads are the difference between two daily readings of GitHub's lifetime counters, available from **2026-10-10** on; the stable/beta split from **2026-10-10**. What these numbers can and cannot tell:*
@@ -2064,16 +2064,16 @@ Quick navigation to repository statistics:
 - *Homebrew counts installs and upgrades made with brew (each fetches its own copy of the Mac file). They are not counted again under macOS, and the "All downloads (incl. Homebrew)" figures include them. For ChromIQ the copies start with 4.3.3-beta.17: brew installs of earlier versions fetched the normal file and count under macOS.*
 - *Clones of the source code are not downloads and are not counted here.*
 
-🆕 **Latest Release:** `v1.1.16` - **3** downloads (published 2026-11-04)
+🆕 **Latest Release:** `v1.1.16` - **4** downloads (published 2026-11-04)
 
 <details>
 <summary><strong>📦 Per-version downloads</strong> (25 releases - click to expand)</summary>
 
 | Release | 🪟 Windows | 🍎 macOS | 🐧 Linux | 🍺 Homebrew | Total |
 |---------|-----------|----------|----------|----------|-------|
-| v1.1.16 | 0 | 3 | 0 | 0 | **3** |
-| v1.1.15 | 0 | 2 | 0 | 0 | **2** |
-| v1.1.14 | 0 | 2 | 0 | 0 | **2** |
+| v1.1.16 | 0 | 4 | 0 | 0 | **4** |
+| v1.1.15 | 0 | 3 | 0 | 0 | **3** |
+| v1.1.14 | 0 | 3 | 0 | 0 | **3** |
 | v1.1.13 | 0 | 2 | 0 | 0 | **2** |
 | v1.1.12 | 0 | 3 | 0 | 0 | **3** |
 | v1.1.11 | 0 | 5 | 0 | 0 | **5** |
@@ -2106,7 +2106,7 @@ Quick navigation to repository statistics:
 | Platform | other | Total |
 |----------|-------|-------|
 | 🪟 Windows | 0 | **0** |
-| 🍎 macOS | 79 | **79** |
+| 🍎 macOS | 82 | **82** |
 | 🐧 Linux | 0 | **0** |
 
 **Top 10 Releases by Downloads (lifetime):**
@@ -2117,12 +2117,12 @@ Quick navigation to repository statistics:
 | v1.1.11 | 5 | 2026-10-20 |
 | v1.1.0 | 5 | 2026-10-15 |
 | v1.0.0 | 5 | 2026-10-02 |
+| v1.1.16 | 4 | 2026-11-04 |
 | v1.1.8 | 4 | 2026-10-19 |
 | v1.1.3 | 4 | 2026-10-17 |
 | v1.0.5 | 4 | 2026-10-13 |
 | v1.0.1 | 4 | 2026-10-03 |
-| v1.1.16 | 3 | 2026-11-04 |
-| v1.1.12 | 3 | 2026-11-03 |
+| v1.1.15 | 3 | 2026-11-04 |
 
 ### 📈 Interactive Charts
 
@@ -2134,7 +2134,7 @@ Quick navigation to repository statistics:
 
 # neolume
 
-![downloads](https://img.shields.io/badge/downloads-209-212121) ![clones](https://img.shields.io/badge/clones-1315-2196F3) ![views](https://img.shields.io/badge/views-29-4CAF50) ![releases](https://img.shields.io/badge/releases-26-6f42c1) ![latest stable v1.0.25](https://img.shields.io/badge/latest%20stable%20v1.0.25-6-212121 "Downloads of the latest stable release, all platforms incl. Homebrew")
+![downloads](https://img.shields.io/badge/downloads-216-212121) ![clones](https://img.shields.io/badge/clones-1315-2196F3) ![views](https://img.shields.io/badge/views-29-4CAF50) ![releases](https://img.shields.io/badge/releases-27-6f42c1) ![latest stable v1.0.26](https://img.shields.io/badge/latest%20stable%20v1.0.26-6-212121 "Downloads of the latest stable release, all platforms incl. Homebrew")
 
 *Tracking since **2026-10-27** (38 active days). Where the 90-day and Lifetime columns match the 30-day column, it is because only ~38 days have been tracked so far.*
 
@@ -2144,7 +2144,7 @@ Quick navigation to repository statistics:
 |--------|-----------|-----------|--------|
 | Clones | 94 | 52 | ▲ +80.8% |
 | Views | 3 | 8 | ▼ -62.5% |
-| Downloads | 25 | 3 | ▲ +733.3% |
+| Downloads | 32 | 3 | ▲ +966.7% |
 
 ### 🗅️ Clones
 
@@ -2186,7 +2186,7 @@ Quick navigation to repository statistics:
 |--------|-------|--------------------------|
 | 👀 Unique visitors | 12 | — |
 | 🗅️ Unique cloners | 125 | 1041.7% |
-| 📥 Downloads | 89 | 741.7% |
+| 📥 Downloads | 96 | 800.0% |
 
 ### 📞 Referrers
 
@@ -2218,22 +2218,22 @@ Quick navigation to repository statistics:
 
 | Platform | Last 30 Days | Last 90 Days | Lifetime |
 |----------|-----------|-----------|----------|
-| 🪟 Windows | 32 | 72 | 70 |
-| 🍎 macOS | 31 | 76 | 74 |
-| 🐧 Linux | 26 | 67 | 65 |
-| **All downloads (incl. Homebrew)** | **89** | **215** | **209** |
+| 🪟 Windows | 35 | 75 | 73 |
+| 🍎 macOS | 33 | 78 | 76 |
+| 🐧 Linux | 28 | 69 | 67 |
+| **All downloads (incl. Homebrew)** | **96** | **222** | **216** |
 
-*ℹ️ Not counted above: 97 lifetime downloads of other release files (demo projects, screenshots, checksums), which are not the app.*
+*ℹ️ Not counted above: 104 lifetime downloads of other release files (demo projects, screenshots, checksums), which are not the app.*
 
 **Downloads in the last 30 and 90 days, all releases (for a user estimate):**
 
 | Window | Channel | All downloads (incl. Homebrew) | 🪟 Windows | 🍎 macOS | 🐧 Linux | 🍺 Homebrew |
 |--------|---------|--------------------------------|---------|-------|-------|----------|
-| 30 days | all | **89** | 32 | 31 | 26 | 0 |
-| 30 days | stable | **89** | 32 | 31 | 26 | 0 |
+| 30 days | all | **96** | 35 | 33 | 28 | 0 |
+| 30 days | stable | **96** | 35 | 33 | 28 | 0 |
 | 30 days | beta | **0** | 0 | 0 | 0 | 0 |
-| 90 days (38 days tracked) | all | **215** | 72 | 76 | 67 | 0 |
-| 90 days | stable | **215** | 72 | 76 | 67 | 0 |
+| 90 days (38 days tracked) | all | **222** | 75 | 78 | 69 | 0 |
+| 90 days | stable | **222** | 75 | 78 | 69 | 0 |
 | 90 days | beta | **0** | 0 | 0 | 0 | 0 |
 
 *Per-day downloads are the difference between two daily readings of GitHub's lifetime counters, available from **2026-10-28** on; the stable/beta split from **2026-10-28**. What these numbers can and cannot tell:*
@@ -2245,13 +2245,14 @@ Quick navigation to repository statistics:
 - *Homebrew counts installs and upgrades made with brew (each fetches its own copy of the Mac file). They are not counted again under macOS, and the "All downloads (incl. Homebrew)" figures include them. For ChromIQ the copies start with 4.3.3-beta.17: brew installs of earlier versions fetched the normal file and count under macOS.*
 - *Clones of the source code are not downloads and are not counted here.*
 
-🆕 **Latest Release:** `v1.0.25` - **6** downloads (published 2026-12-03)
+🆕 **Latest Release:** `v1.0.26` - **6** downloads (published 2026-12-04)
 
 <details>
-<summary><strong>📦 Per-version downloads</strong> (26 releases - click to expand)</summary>
+<summary><strong>📦 Per-version downloads</strong> (27 releases - click to expand)</summary>
 
 | Release | 🪟 Windows | 🍎 macOS | 🐧 Linux | 🍺 Homebrew | Total |
 |---------|-----------|----------|----------|----------|-------|
+| v1.0.26 | 2 | 2 | 2 | 0 | **6** |
 | v1.0.25 | 2 | 2 | 2 | 0 | **6** |
 | v1.0.24 | 2 | 2 | 2 | 0 | **6** |
 | v1.0.23 | 3 | 5 | 2 | 0 | **10** |
@@ -2262,7 +2263,7 @@ Quick navigation to repository statistics:
 | v1.0.18 | 2 | 2 | 2 | 0 | **6** |
 | v1.0.17 | 2 | 2 | 2 | 0 | **6** |
 | v1.0.16 | 2 | 2 | 2 | 0 | **6** |
-| v1.0.15 | 13 | 10 | 9 | 0 | **32** |
+| v1.0.15 | 14 | 10 | 9 | 0 | **33** |
 | v1.0.14 | 2 | 2 | 2 | 0 | **6** |
 | v1.0.13 | 2 | 2 | 2 | 0 | **6** |
 | v1.0.12 | 6 | 5 | 6 | 0 | **17** |
@@ -2287,15 +2288,15 @@ Quick navigation to repository statistics:
 
 | Platform | arm64 | x86_64 | Total |
 |----------|-------|-------|-------|
-| 🪟 Windows | 35 | 35 | **70** |
-| 🍎 macOS | 38 | 36 | **74** |
-| 🐧 Linux | 32 | 33 | **65** |
+| 🪟 Windows | 37 | 36 | **73** |
+| 🍎 macOS | 39 | 37 | **76** |
+| 🐧 Linux | 33 | 34 | **67** |
 
 **Top 10 Releases by Downloads (lifetime):**
 
 | Release | Downloads | Published |
 |---------|-----------|-----------|
-| v1.0.15 | 32 | 2026-11-04 |
+| v1.0.15 | 33 | 2026-11-04 |
 | v1.0.12 | 17 | 2026-11-03 |
 | v1.0.23 | 10 | 2026-11-10 |
 | v1.0.3 | 9 | 2026-10-27 |
@@ -2312,6 +2313,7 @@ Quick navigation to repository statistics:
 
 | Release | Published | Age | 🪟 | 🍎 | 🐧 | 🍺 | All downloads (incl. Homebrew) |
 |---------|-----------|-----|----|----|----|----|------------------------------|
+| v1.0.26 | 2026-12-04 | 1d | 2 | 2 | 2 | 0 | **6** |
 | v1.0.25 | 2026-12-03 | 2d | 2 | 2 | 2 | 0 | **6** |
 | v1.0.24 | 2026-12-03 | 2d | 2 | 2 | 2 | 0 | **6** |
 
