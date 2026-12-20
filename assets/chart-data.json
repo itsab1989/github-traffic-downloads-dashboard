@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:11:28.330044Z",
+  "generated_at": "2026-12-20T05:23:30.866874Z",
   "estimate_notes": [
     "A download is a file someone fetched, not a person. One person on two computers, or one who downloads the same version twice, counts twice.",
     "People who installed once and never update do not show up at all after their first download, however much they use the app.",
@@ -10335,7 +10335,7 @@
           41,
           30,
           27,
-          27
+          26
         ],
         "views_unique": [
           3,
@@ -20677,7 +20677,7 @@
             1,
             2,
             0,
-            0,
+            3,
             0
           ],
           "views": [
@@ -20739,7 +20739,7 @@
             53,
             42,
             13,
-            7,
+            10,
             0
           ],
           "views": [
@@ -20811,7 +20811,7 @@
             262,
             31,
             95,
-            20,
+            23,
             0
           ],
           "views": [
@@ -21005,8 +21005,8 @@
             2321,
             2323,
             2323,
-            2323,
-            2323
+            2326,
+            2326
           ],
           "views": [
             18,
@@ -21242,7 +21242,7 @@
           26,
           25,
           19,
-          19
+          14
         ],
         "views_unique": [
           4,

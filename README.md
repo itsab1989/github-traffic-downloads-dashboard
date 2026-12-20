@@ -7,7 +7,7 @@ https://itsab1989.github.io/github-traffic-downloads-dashboard/
 
 This dashboard tracks historical traffic data (clones, views, and release downloads) for GitHub repositories.
 
-**Last Updated:** 2026-12-20T00:11:28.330044Z
+**Last Updated:** 2026-12-20T05:23:30.866874Z
 
 ## 📋 How Metrics Are Calculated
 
@@ -1962,15 +1962,15 @@ Quick navigation to repository statistics:
 
 # MacReplica
 
-![downloads](https://img.shields.io/badge/downloads-82-212121) ![clones](https://img.shields.io/badge/clones-2323-2196F3) ![views](https://img.shields.io/badge/views-152-4CAF50) ![releases](https://img.shields.io/badge/releases-25-6f42c1) ![latest stable v1.1.16](https://img.shields.io/badge/latest%20stable%20v1.1.16-4-212121 "Downloads of the latest stable release, all platforms incl. Homebrew")
+![downloads](https://img.shields.io/badge/downloads-82-212121) ![clones](https://img.shields.io/badge/clones-2326-2196F3) ![views](https://img.shields.io/badge/views-152-4CAF50) ![releases](https://img.shields.io/badge/releases-25-6f42c1) ![latest stable v1.1.16](https://img.shields.io/badge/latest%20stable%20v1.1.16-4-212121 "Downloads of the latest stable release, all platforms incl. Homebrew")
 
-*Tracking since **2026-10-02** (77 active days). Where the 90-day and Lifetime columns match the 30-day column, it is because only ~77 days have been tracked so far.*
+*Tracking since **2026-10-02** (79 active days). Where the 90-day and Lifetime columns match the 30-day column, it is because only ~79 days have been tracked so far.*
 
 **This week vs last week:**
 
 | Metric | This week | Last week | Change |
 |--------|-----------|-----------|--------|
-| Clones | 7 | 11 | ▼ -36.4% |
+| Clones | 10 | 11 | ▼ -9.1% |
 | Views | 0 | 0 | — |
 | Downloads | 0 | 0 | — |
 
@@ -1980,9 +1980,9 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 117 | 60 |
-| Last 90 Days | 2323 | 795 |
-| Lifetime | 2323 | 795 |
+| Last 30 Days | 120 | 63 |
+| Last 90 Days | 2326 | 798 |
+| Lifetime | 2326 | 798 |
 
 ### 📄 Repeat vs New Clones
 
@@ -1992,9 +1992,9 @@ Quick navigation to repository statistics:
 
 | Period | Total Clones | Unique Clones | Repeat Clones | Repeat % |
 |--------|--------------|----------------|----------------|----------|
-| Last 30 Days | 117 | 60 | 57 | 48.7% |
-| Last 90 Days | 2323 | 795 | 1528 | 65.8% |
-| Lifetime | 2323 | 795 | 1528 | 65.8% |
+| Last 30 Days | 120 | 63 | 57 | 47.5% |
+| Last 90 Days | 2326 | 798 | 1528 | 65.7% |
+| Lifetime | 2326 | 798 | 1528 | 65.7% |
 
 ### 👀 Views
 
@@ -2013,7 +2013,7 @@ Quick navigation to repository statistics:
 | Action | Count | Ratio to unique visitors |
 |--------|-------|--------------------------|
 | 👀 Unique visitors | 0 | — |
-| 🗅️ Unique cloners | 60 | — |
+| 🗅️ Unique cloners | 63 | — |
 | 📥 Downloads | 4 | — |
 
 ### 📞 Referrers
