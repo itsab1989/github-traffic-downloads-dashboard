@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:32:23.004542Z",
+  "generated_at": "2026-12-24T16:53:22.491710Z",
   "estimate_notes": [
     "A download is a file someone fetched, not a person. One person on two computers, or one who downloads the same version twice, counts twice.",
     "People who installed once and never update do not show up at all after their first download, however much they use the app.",
@@ -1214,18 +1214,18 @@
             {
               "days": 30,
               "all": {
-                "total": 1319,
-                "windows": 519,
-                "macos": 401,
-                "linux": 171,
-                "homebrew": 228
+                "total": 1345,
+                "windows": 527,
+                "macos": 409,
+                "linux": 175,
+                "homebrew": 234
               },
               "stable": {
-                "total": 1318,
-                "windows": 518,
-                "macos": 401,
-                "linux": 171,
-                "homebrew": 228
+                "total": 1344,
+                "windows": 526,
+                "macos": 409,
+                "linux": 175,
+                "homebrew": 234
               },
               "beta": {
                 "total": 1,
@@ -1240,18 +1240,18 @@
             {
               "days": 90,
               "all": {
-                "total": 9954,
-                "windows": 3145,
-                "macos": 3828,
-                "linux": 2290,
-                "homebrew": 691
+                "total": 9980,
+                "windows": 3153,
+                "macos": 3836,
+                "linux": 2294,
+                "homebrew": 697
               },
               "stable": {
-                "total": 5022,
-                "windows": 1761,
-                "macos": 1738,
-                "linux": 883,
-                "homebrew": 640
+                "total": 5048,
+                "windows": 1769,
+                "macos": 1746,
+                "linux": 887,
+                "homebrew": 646
               },
               "beta": {
                 "total": 4977,
@@ -1265,11 +1265,11 @@
             }
           ],
           "lifetime": {
-            "total": 12922,
-            "windows": 4020,
-            "macos": 5748,
-            "linux": 2463,
-            "homebrew": 691,
+            "total": 12948,
+            "windows": 4028,
+            "macos": 5756,
+            "linux": 2467,
+            "homebrew": 697,
             "other": 198
           },
           "rolling_series": {
@@ -1645,7 +1645,7 @@
               1366,
               1379,
               1406,
-              1319
+              1345
             ],
             "windows": [
               214,
@@ -1832,7 +1832,7 @@
               534,
               538,
               542,
-              519
+              527
             ],
             "macos": [
               655,
@@ -2019,7 +2019,7 @@
               413,
               417,
               424,
-              401
+              409
             ],
             "linux": [
               22,
@@ -2206,7 +2206,7 @@
               173,
               175,
               183,
-              171
+              175
             ],
             "homebrew": [
               0,
@@ -2393,7 +2393,7 @@
               246,
               249,
               257,
-              228
+              234
             ],
             "stable_total": [
               774,
@@ -2580,7 +2580,7 @@
               1365,
               1378,
               1405,
-              1318
+              1344
             ],
             "beta_total": [
               117,
@@ -3724,7 +3724,7 @@
             34,
             49,
             51,
-            18
+            44
           ],
           "windows": [
             23,
@@ -3756,7 +3756,7 @@
             15,
             16,
             12,
-            7
+            15
           ],
           "macos": [
             12,
@@ -3788,7 +3788,7 @@
             11,
             16,
             17,
-            6
+            14
           ],
           "linux": [
             6,
@@ -3820,7 +3820,7 @@
             2,
             6,
             10,
-            2
+            6
           ],
           "homebrew": [
             9,
@@ -3852,7 +3852,7 @@
             6,
             11,
             12,
-            3
+            9
           ]
         },
         "cumulative": {
@@ -4288,7 +4288,7 @@
             12804,
             12853,
             12904,
-            12922
+            12948
           ],
           "windows": [
             90,
@@ -4505,7 +4505,7 @@
             3985,
             4001,
             4013,
-            4020
+            4028
           ],
           "macos": [
             479,
@@ -4722,7 +4722,7 @@
             5709,
             5725,
             5742,
-            5748
+            5756
           ],
           "linux": [
             31,
@@ -4939,7 +4939,7 @@
             2445,
             2451,
             2461,
-            2463
+            2467
           ],
           "homebrew": [
             0,
@@ -5156,10 +5156,18 @@
             665,
             676,
             688,
-            691
+            697
           ]
         },
         "releases": [
+          {
+            "date": "2026-12-24",
+            "tag": "v4.3.127"
+          },
+          {
+            "date": "2026-12-24",
+            "tag": "v4.3.126"
+          },
           {
             "date": "2026-12-24",
             "tag": "v4.3.125"
@@ -9275,14 +9283,36 @@
         ],
         "reception": [
           {
-            "tag": "v4.3.125",
+            "tag": "v4.3.127",
+            "published": "2026-12-24",
+            "age_days": 1,
+            "windows": 0,
+            "macos": 0,
+            "linux": 2,
+            "homebrew": 0,
+            "total": 2,
+            "prerelease": false
+          },
+          {
+            "tag": "v4.3.126",
             "published": "2026-12-24",
             "age_days": 1,
             "windows": 4,
-            "macos": 1,
+            "macos": 5,
             "linux": 2,
-            "homebrew": 2,
-            "total": 9,
+            "homebrew": 5,
+            "total": 16,
+            "prerelease": false
+          },
+          {
+            "tag": "v4.3.125",
+            "published": "2026-12-24",
+            "age_days": 1,
+            "windows": 7,
+            "macos": 4,
+            "linux": 2,
+            "homebrew": 3,
+            "total": 16,
             "prerelease": false
           },
           {
@@ -9416,31 +9446,35 @@
             "homebrew": 5,
             "total": 49,
             "prerelease": false
-          },
-          {
-            "tag": "v4.3.112",
-            "published": "2026-12-15",
-            "age_days": 10,
-            "windows": 5,
-            "macos": 4,
-            "linux": 2,
-            "homebrew": 3,
-            "total": 14,
-            "prerelease": false
-          },
-          {
-            "tag": "v4.3.111",
-            "published": "2026-12-15",
-            "age_days": 10,
-            "windows": 4,
-            "macos": 4,
-            "linux": 2,
-            "homebrew": 3,
-            "total": 13,
-            "prerelease": false
           }
         ],
         "launch_curves": [
+          {
+            "tag": "v4.3.127",
+            "points": [
+              {
+                "h": 0,
+                "downloads": 0
+              },
+              {
+                "h": 1.04,
+                "downloads": 2
+              }
+            ]
+          },
+          {
+            "tag": "v4.3.126",
+            "points": [
+              {
+                "h": 0,
+                "downloads": 0
+              },
+              {
+                "h": 5.8,
+                "downloads": 16
+              }
+            ]
+          },
           {
             "tag": "v4.3.125",
             "points": [
@@ -9455,6 +9489,10 @@
               {
                 "h": 6.84,
                 "downloads": 9
+              },
+              {
+                "h": 14.19,
+                "downloads": 16
               }
             ]
           },
@@ -9518,44 +9556,6 @@
               {
                 "h": 12.05,
                 "downloads": 15
-              }
-            ]
-          },
-          {
-            "tag": "v4.3.121",
-            "points": [
-              {
-                "h": 0,
-                "downloads": 0
-              },
-              {
-                "h": 3.95,
-                "downloads": 8
-              },
-              {
-                "h": 8.02,
-                "downloads": 10
-              },
-              {
-                "h": 15.15,
-                "downloads": 13
-              }
-            ]
-          },
-          {
-            "tag": "v4.3.120",
-            "points": [
-              {
-                "h": 0,
-                "downloads": 0
-              },
-              {
-                "h": 3.91,
-                "downloads": 8
-              },
-              {
-                "h": 8.91,
-                "downloads": 13
               }
             ]
           }
