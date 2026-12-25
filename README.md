@@ -7,7 +7,7 @@ https://itsab1989.github.io/github-traffic-downloads-dashboard/
 
 This dashboard tracks historical traffic data (clones, views, and release downloads) for GitHub repositories.
 
-**Last Updated:** 2026-12-24T21:42:16.381902Z
+**Last Updated:** 2026-12-25T01:57:01.737118Z
 
 ## 📋 How Metrics Are Calculated
 
@@ -97,7 +97,7 @@ Quick navigation to repository statistics:
 
 # ChromIQ
 
-![downloads incl. Homebrew](https://img.shields.io/badge/downloads%20incl.%20Homebrew-12952-212121) ![clones](https://img.shields.io/badge/clones-43645-2196F3) ![views](https://img.shields.io/badge/views-13183-4CAF50) ![releases](https://img.shields.io/badge/releases-1030-6f42c1) ![latest stable v4.3.127](https://img.shields.io/badge/latest%20stable%20v4.3.127-6-212121 "Downloads of the latest stable release, all platforms incl. Homebrew") ![latest beta v4.3.10-beta.1](https://img.shields.io/badge/latest%20beta%20v4.3.10--beta.1-14-757575 "Downloads of the latest beta release, all platforms incl. Homebrew")
+![downloads incl. Homebrew](https://img.shields.io/badge/downloads%20incl.%20Homebrew-12953-212121) ![clones](https://img.shields.io/badge/clones-43645-2196F3) ![views](https://img.shields.io/badge/views-13183-4CAF50) ![releases](https://img.shields.io/badge/releases-1030-6f42c1) ![latest stable v4.3.127](https://img.shields.io/badge/latest%20stable%20v4.3.127-7-212121 "Downloads of the latest stable release, all platforms incl. Homebrew") ![latest beta v4.3.10-beta.1](https://img.shields.io/badge/latest%20beta%20v4.3.10--beta.1-14-757575 "Downloads of the latest beta release, all platforms incl. Homebrew")
 
 *Tracking since **2026-05-02** (235 active days). Where the 90-day and Lifetime columns match the 30-day column, it is because only ~235 days have been tracked so far.*
 
@@ -105,9 +105,9 @@ Quick navigation to repository statistics:
 
 | Metric | This week | Last week | Change |
 |--------|-----------|-----------|--------|
-| Clones | 468 | 1465 | ▼ -68.1% |
-| Views | 429 | 552 | ▼ -22.3% |
-| Downloads | 276 | 305 | ▼ -9.5% |
+| Clones | 415 | 1450 | ▼ -71.4% |
+| Views | 352 | 540 | ▼ -34.8% |
+| Downloads | 250 | 295 | ▼ -15.3% |
 
 ### 🗅️ Clones
 
@@ -115,8 +115,8 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 4302 | 1174 |
-| Last 90 Days | 15222 | 2656 |
+| Last 30 Days | 4166 | 1140 |
+| Last 90 Days | 14955 | 2552 |
 | Lifetime | 43645 | 11310 |
 
 ### 📄 Repeat vs New Clones
@@ -127,8 +127,8 @@ Quick navigation to repository statistics:
 
 | Period | Total Clones | Unique Clones | Repeat Clones | Repeat % |
 |--------|--------------|----------------|----------------|----------|
-| Last 30 Days | 4302 | 1174 | 3128 | 72.7% |
-| Last 90 Days | 15222 | 2656 | 12566 | 82.6% |
+| Last 30 Days | 4166 | 1140 | 3026 | 72.6% |
+| Last 90 Days | 14955 | 2552 | 12403 | 82.9% |
 | Lifetime | 43645 | 11310 | 32335 | 74.1% |
 
 ### 👀 Views
@@ -137,8 +137,8 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 2042 | 728 |
-| Last 90 Days | 5773 | 2181 |
+| Last 30 Days | 1985 | 701 |
+| Last 90 Days | 5730 | 2169 |
 | Lifetime | 13183 | 4020 |
 
 ### 🎯 Engagement Ratios
@@ -147,9 +147,9 @@ Quick navigation to repository statistics:
 
 | Action | Count | Ratio to unique visitors |
 |--------|-------|--------------------------|
-| 👀 Unique visitors | 728 | — |
-| 🗅️ Unique cloners | 1174 | 161.3% |
-| 📥 Downloads | 1349 | 185.3% |
+| 👀 Unique visitors | 701 | — |
+| 🗅️ Unique cloners | 1140 | 162.6% |
+| 📥 Downloads | 1300 | 185.4% |
 
 ### 📞 Referrers
 
@@ -178,8 +178,8 @@ Quick navigation to repository statistics:
 
 | Period | Total Views | Unique Visitors | Repeat Visitors | Repeat % |
 |--------|-------------|-----------------|-----------------|----------|
-| Last 30 Days | 2042 | 728 | 1314 | 64.3% |
-| Last 90 Days | 5773 | 2181 | 3592 | 62.2% |
+| Last 30 Days | 1985 | 701 | 1284 | 64.7% |
+| Last 90 Days | 5730 | 2169 | 3561 | 62.1% |
 | Lifetime | 13183 | 4020 | 9163 | 69.5% |
 
 ### 📥 Release Downloads
@@ -190,11 +190,11 @@ Quick navigation to repository statistics:
 
 | Platform | Last 30 Days | Last 90 Days | Lifetime |
 |----------|-----------|-----------|----------|
-| 🪟 Windows | 527 | 3153 | 4028 |
-| 🍎 macOS | 411 | 3838 | 5758 |
-| 🐧 Linux | 175 | 2294 | 2467 |
-| 🍺 Homebrew | 236 | 699 | 699 |
-| **All downloads (incl. Homebrew)** | **1349** | **9984** | **12952** |
+| 🪟 Windows | 504 | 3152 | 4028 |
+| 🍎 macOS | 399 | 3835 | 5758 |
+| 🐧 Linux | 169 | 2294 | 2467 |
+| 🍺 Homebrew | 228 | 700 | 700 |
+| **All downloads (incl. Homebrew)** | **1300** | **9981** | **12953** |
 
 *ℹ️ Not counted above: 198 lifetime downloads of other release files (demo projects, screenshots, checksums), which are not the app.*
 
@@ -202,12 +202,12 @@ Quick navigation to repository statistics:
 
 | Window | Channel | All downloads (incl. Homebrew) | 🪟 Windows | 🍎 macOS | 🐧 Linux | 🍺 Homebrew |
 |--------|---------|--------------------------------|---------|-------|-------|----------|
-| 30 days | all | **1349** | 527 | 411 | 175 | 236 |
-| 30 days | stable | **1348** | 526 | 411 | 175 | 236 |
-| 30 days | beta | **1** | 1 | 0 | 0 | 0 |
-| 90 days | all | **9984** | 3153 | 3838 | 2294 | 699 |
-| 90 days | stable | **5052** | 1769 | 1748 | 887 | 648 |
-| 90 days | beta | **4977** | 1395 | 2124 | 1407 | 51 |
+| 30 days | all | **1300** | 504 | 399 | 169 | 228 |
+| 30 days | stable | **1300** | 504 | 399 | 169 | 228 |
+| 30 days | beta | **0** | 0 | 0 | 0 | 0 |
+| 90 days | all | **9981** | 3152 | 3835 | 2294 | 700 |
+| 90 days | stable | **5051** | 1769 | 1746 | 887 | 649 |
+| 90 days | beta | **4975** | 1394 | 2123 | 1407 | 51 |
 
 *Per-day downloads are the difference between two daily readings of GitHub's lifetime counters, available from **2026-05-25** on; the stable/beta split from **2026-05-25**. What these numbers can and cannot tell:*
 
@@ -218,14 +218,14 @@ Quick navigation to repository statistics:
 - *Homebrew counts installs and upgrades made with brew (each fetches its own copy of the Mac file). They are not counted again under macOS, and the "All downloads (incl. Homebrew)" figures include them. For ChromIQ the copies start with 4.3.3-beta.17: brew installs of earlier versions fetched the normal file and count under macOS.*
 - *Clones of the source code are not downloads and are not counted here.*
 
-🆕 **Latest Release:** `v4.3.127` - **6** downloads (published 2026-12-24)
+🆕 **Latest Release:** `v4.3.127` - **7** downloads (published 2026-12-24)
 
 <details>
 <summary><strong>📦 Per-version downloads</strong> (1030 releases - click to expand)</summary>
 
 | Release | 🪟 Windows | 🍎 macOS | 🐧 Linux | 🍺 Homebrew | Total |
 |---------|-----------|----------|----------|----------|-------|
-| v4.3.127 | 0 | 2 | 2 | 2 | **6** |
+| v4.3.127 | 0 | 2 | 2 | 3 | **7** |
 | v4.3.126 | 4 | 5 | 2 | 5 | **16** |
 | v4.3.125 | 7 | 4 | 2 | 3 | **16** |
 | v4.3.124 | 5 | 8 | 2 | 3 | **18** |
@@ -1267,7 +1267,7 @@ Quick navigation to repository statistics:
 | 🪟 Windows | 1215 | 2813 | 0 | **4028** |
 | 🍎 macOS | 2757 | 1483 | 1518 | **5758** |
 | 🐧 Linux | 1133 | 1334 | 0 | **2467** |
-| 🍺 Homebrew | 496 | 203 | 0 | **699** |
+| 🍺 Homebrew | 497 | 203 | 0 | **700** |
 
 *💡 Low-volume builds (<2% of lifetime downloads), candidates to stop shipping: 🍺 Homebrew x86_64 (203, 1.6%).*
 
@@ -1292,32 +1292,31 @@ Quick navigation to repository statistics:
 
 | Release | Published | Age | 🪟 | 🍎 | 🐧 | 🍺 | All downloads (incl. Homebrew) |
 |---------|-----------|-----|----|----|----|----|------------------------------|
-| v4.3.127 | 2026-12-24 | 1d | 0 | 2 | 2 | 2 | **6** |
-| v4.3.126 | 2026-12-24 | 1d | 4 | 5 | 2 | 5 | **16** |
-| v4.3.125 | 2026-12-24 | 1d | 7 | 4 | 2 | 3 | **16** |
-| v4.3.124 | 2026-12-23 | 2d | 5 | 8 | 2 | 3 | **18** |
-| v4.3.123 | 2026-12-23 | 2d | 4 | 6 | 2 | 6 | **18** |
-| v4.3.122 | 2026-12-23 | 2d | 5 | 5 | 2 | 3 | **15** |
-| v4.3.121 | 2026-12-22 | 3d | 4 | 4 | 2 | 3 | **13** |
-| v4.3.120 | 2026-12-22 | 3d | 4 | 3 | 2 | 4 | **13** |
-| v4.3.119 | 2026-12-22 | 3d | 7 | 4 | 2 | 5 | **18** |
-| v4.3.118 | 2026-12-21 | 4d | 13 | 9 | 2 | 6 | **30** |
-| v4.3.117 | 2026-12-19 | 6d | 9 | 18 | 7 | 7 | **41** |
-| v4.3.116 | 2026-12-19 | 6d | 15 | 11 | 2 | 4 | **32** |
-| v4.3.115 | 2026-12-18 | 7d | 6 | 5 | 2 | 2 | **15** |
-| v4.3.114 | 2026-12-17 | 8d | 14 | 10 | 2 | 4 | **30** |
-| v4.3.113 | 2026-12-15 | 10d | 23 | 17 | 4 | 5 | **49** |
-| v4.3.112 | 2026-12-15 | 10d | 5 | 4 | 2 | 3 | **14** |
-| v4.3.111 | 2026-12-15 | 10d | 4 | 4 | 2 | 3 | **13** |
-| v4.3.110 | 2026-12-15 | 10d | 4 | 3 | 2 | 2 | **11** |
-| v4.3.109 | 2026-12-14 | 11d | 5 | 4 | 2 | 4 | **15** |
-| v4.3.108 | 2026-12-14 | 11d | 11 | 5 | 4 | 4 | **24** |
-| v4.3.107 | 2026-12-14 | 11d | 5 | 4 | 3 | 6 | **18** |
-| v4.3.106 | 2026-12-13 | 12d | 5 | 6 | 2 | 2 | **15** |
-| v4.3.105 | 2026-12-13 | 12d | 7 | 6 | 2 | 6 | **21** |
-| v4.3.104 | 2026-12-12 | 13d | 9 | 4 | 3 | 3 | **19** |
-| v4.3.103 | 2026-12-12 | 13d | 7 | 3 | 4 | 3 | **17** |
-| v4.3.102 | 2026-12-11 | 14d | 5 | 4 | 2 | 2 | **13** |
+| v4.3.127 | 2026-12-24 | 2d | 0 | 2 | 2 | 3 | **7** |
+| v4.3.126 | 2026-12-24 | 2d | 4 | 5 | 2 | 5 | **16** |
+| v4.3.125 | 2026-12-24 | 2d | 7 | 4 | 2 | 3 | **16** |
+| v4.3.124 | 2026-12-23 | 3d | 5 | 8 | 2 | 3 | **18** |
+| v4.3.123 | 2026-12-23 | 3d | 4 | 6 | 2 | 6 | **18** |
+| v4.3.122 | 2026-12-23 | 3d | 5 | 5 | 2 | 3 | **15** |
+| v4.3.121 | 2026-12-22 | 4d | 4 | 4 | 2 | 3 | **13** |
+| v4.3.120 | 2026-12-22 | 4d | 4 | 3 | 2 | 4 | **13** |
+| v4.3.119 | 2026-12-22 | 4d | 7 | 4 | 2 | 5 | **18** |
+| v4.3.118 | 2026-12-21 | 5d | 13 | 9 | 2 | 6 | **30** |
+| v4.3.117 | 2026-12-19 | 7d | 9 | 18 | 7 | 7 | **41** |
+| v4.3.116 | 2026-12-19 | 7d | 15 | 11 | 2 | 4 | **32** |
+| v4.3.115 | 2026-12-18 | 8d | 6 | 5 | 2 | 2 | **15** |
+| v4.3.114 | 2026-12-17 | 9d | 14 | 10 | 2 | 4 | **30** |
+| v4.3.113 | 2026-12-15 | 11d | 23 | 17 | 4 | 5 | **49** |
+| v4.3.112 | 2026-12-15 | 11d | 5 | 4 | 2 | 3 | **14** |
+| v4.3.111 | 2026-12-15 | 11d | 4 | 4 | 2 | 3 | **13** |
+| v4.3.110 | 2026-12-15 | 11d | 4 | 3 | 2 | 2 | **11** |
+| v4.3.109 | 2026-12-14 | 12d | 5 | 4 | 2 | 4 | **15** |
+| v4.3.108 | 2026-12-14 | 12d | 11 | 5 | 4 | 4 | **24** |
+| v4.3.107 | 2026-12-14 | 12d | 5 | 4 | 3 | 6 | **18** |
+| v4.3.106 | 2026-12-13 | 13d | 5 | 6 | 2 | 2 | **15** |
+| v4.3.105 | 2026-12-13 | 13d | 7 | 6 | 2 | 6 | **21** |
+| v4.3.104 | 2026-12-12 | 14d | 9 | 4 | 3 | 3 | **19** |
+| v4.3.103 | 2026-12-12 | 14d | 7 | 3 | 4 | 3 | **17** |
 
 ### 📈 Interactive Charts
 
@@ -1337,9 +1336,9 @@ Quick navigation to repository statistics:
 
 | Metric | This week | Last week | Change |
 |--------|-----------|-----------|--------|
-| Clones | 4 | 15 | ▼ -73.3% |
-| Views | 6 | 5 | ▲ +20.0% |
-| Downloads | 1 | 0 | — |
+| Clones | 3 | 16 | ▼ -81.2% |
+| Views | 3 | 8 | ▼ -62.5% |
+| Downloads | 0 | 1 | ▼ -100.0% |
 
 ### 🗅️ Clones
 
@@ -1347,7 +1346,7 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 89 | 85 |
+| Last 30 Days | 85 | 83 |
 | Last 90 Days | 176 | 166 |
 | Lifetime | 530 | 347 |
 
@@ -1359,7 +1358,7 @@ Quick navigation to repository statistics:
 
 | Period | Total Clones | Unique Clones | Repeat Clones | Repeat % |
 |--------|--------------|----------------|----------------|----------|
-| Last 30 Days | 89 | 85 | 4 | 4.5% |
+| Last 30 Days | 85 | 83 | 2 | 2.4% |
 | Last 90 Days | 176 | 166 | 10 | 5.7% |
 | Lifetime | 530 | 347 | 183 | 34.5% |
 
@@ -1369,7 +1368,7 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 37 | 18 |
+| Last 30 Days | 35 | 17 |
 | Last 90 Days | 98 | 54 |
 | Lifetime | 207 | 102 |
 
@@ -1379,9 +1378,9 @@ Quick navigation to repository statistics:
 
 | Action | Count | Ratio to unique visitors |
 |--------|-------|--------------------------|
-| 👀 Unique visitors | 18 | — |
-| 🗅️ Unique cloners | 85 | 472.2% |
-| 📥 Downloads | 6 | 33.3% |
+| 👀 Unique visitors | 17 | — |
+| 🗅️ Unique cloners | 83 | 488.2% |
+| 📥 Downloads | 5 | 29.4% |
 
 ### 📞 Referrers
 
@@ -1402,7 +1401,7 @@ Quick navigation to repository statistics:
 
 | Period | Total Views | Unique Visitors | Repeat Visitors | Repeat % |
 |--------|-------------|-----------------|-----------------|----------|
-| Last 30 Days | 37 | 18 | 19 | 51.4% |
+| Last 30 Days | 35 | 17 | 18 | 51.4% |
 | Last 90 Days | 98 | 54 | 44 | 44.9% |
 | Lifetime | 207 | 102 | 105 | 50.7% |
 
@@ -1414,17 +1413,17 @@ Quick navigation to repository statistics:
 
 | Platform | Last 30 Days | Last 90 Days | Lifetime |
 |----------|-----------|-----------|----------|
-| 🪟 Windows | 6 | 15 | 33 |
+| 🪟 Windows | 5 | 15 | 33 |
 | 🍎 macOS | 0 | 5 | 29 |
 | 🐧 Linux | 0 | 5 | 8 |
-| **All downloads (incl. Homebrew)** | **6** | **25** | **70** |
+| **All downloads (incl. Homebrew)** | **5** | **25** | **70** |
 
 **Downloads in the last 30 and 90 days, all releases (for a user estimate):**
 
 | Window | Channel | All downloads (incl. Homebrew) | 🪟 Windows | 🍎 macOS | 🐧 Linux | 🍺 Homebrew |
 |--------|---------|--------------------------------|---------|-------|-------|----------|
-| 30 days | all | **6** | 6 | 0 | 0 | 0 |
-| 30 days | stable | **6** | 6 | 0 | 0 | 0 |
+| 30 days | all | **5** | 5 | 0 | 0 | 0 |
+| 30 days | stable | **5** | 5 | 0 | 0 | 0 |
 | 30 days | beta | **0** | 0 | 0 | 0 | 0 |
 | 90 days | all | **25** | 15 | 5 | 5 | 0 |
 | 90 days | stable | **25** | 15 | 5 | 5 | 0 |
@@ -1495,7 +1494,7 @@ Quick navigation to repository statistics:
 | Metric | This week | Last week | Change |
 |--------|-----------|-----------|--------|
 | Clones | 3 | 2 | ▲ +50.0% |
-| Views | 0 | 11 | ▼ -100.0% |
+| Views | 0 | 6 | ▼ -100.0% |
 | Downloads | 0 | 0 | — |
 
 ### 🗅️ Clones
@@ -1504,8 +1503,8 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 28 | 21 |
-| Last 90 Days | 52 | 43 |
+| Last 30 Days | 23 | 16 |
+| Last 90 Days | 50 | 42 |
 | Lifetime | 2538 | 554 |
 
 ### 📄 Repeat vs New Clones
@@ -1516,8 +1515,8 @@ Quick navigation to repository statistics:
 
 | Period | Total Clones | Unique Clones | Repeat Clones | Repeat % |
 |--------|--------------|----------------|----------------|----------|
-| Last 30 Days | 28 | 21 | 7 | 25.0% |
-| Last 90 Days | 52 | 43 | 9 | 17.3% |
+| Last 30 Days | 23 | 16 | 7 | 30.4% |
+| Last 90 Days | 50 | 42 | 8 | 16.0% |
 | Lifetime | 2538 | 554 | 1984 | 78.2% |
 
 ### 👀 Views
@@ -1526,7 +1525,7 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 20 | 17 |
+| Last 30 Days | 19 | 16 |
 | Last 90 Days | 55 | 32 |
 | Lifetime | 118 | 48 |
 
@@ -1536,9 +1535,9 @@ Quick navigation to repository statistics:
 
 | Action | Count | Ratio to unique visitors |
 |--------|-------|--------------------------|
-| 👀 Unique visitors | 17 | — |
-| 🗅️ Unique cloners | 21 | 123.5% |
-| 📥 Downloads | 2 | 11.8% |
+| 👀 Unique visitors | 16 | — |
+| 🗅️ Unique cloners | 16 | 100.0% |
+| 📥 Downloads | 2 | 12.5% |
 
 ### 📞 Referrers
 
@@ -1558,7 +1557,7 @@ Quick navigation to repository statistics:
 
 | Period | Total Views | Unique Visitors | Repeat Visitors | Repeat % |
 |--------|-------------|-----------------|-----------------|----------|
-| Last 30 Days | 20 | 17 | 3 | 15.0% |
+| Last 30 Days | 19 | 16 | 3 | 15.8% |
 | Last 90 Days | 55 | 32 | 23 | 41.8% |
 | Lifetime | 118 | 48 | 70 | 59.3% |
 
@@ -1746,7 +1745,7 @@ Quick navigation to repository statistics:
 
 | Metric | This week | Last week | Change |
 |--------|-----------|-----------|--------|
-| Clones | 429 | 98 | ▲ +337.8% |
+| Clones | 208 | 315 | ▼ -34.0% |
 | Views | 3 | 1 | ▲ +200.0% |
 | Downloads | 0 | 0 | — |
 
@@ -1756,8 +1755,8 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 831 | 281 |
-| Last 90 Days | 3171 | 1226 |
+| Last 30 Days | 815 | 272 |
+| Last 90 Days | 3142 | 1214 |
 | Lifetime | 10546 | 5677 |
 
 ### 📄 Repeat vs New Clones
@@ -1768,8 +1767,8 @@ Quick navigation to repository statistics:
 
 | Period | Total Clones | Unique Clones | Repeat Clones | Repeat % |
 |--------|--------------|----------------|----------------|----------|
-| Last 30 Days | 831 | 281 | 550 | 66.2% |
-| Last 90 Days | 3171 | 1226 | 1945 | 61.3% |
+| Last 30 Days | 815 | 272 | 543 | 66.6% |
+| Last 90 Days | 3142 | 1214 | 1928 | 61.4% |
 | Lifetime | 10546 | 5677 | 4869 | 46.2% |
 
 ### 👀 Views
@@ -1789,7 +1788,7 @@ Quick navigation to repository statistics:
 | Action | Count | Ratio to unique visitors |
 |--------|-------|--------------------------|
 | 👀 Unique visitors | 4 | — |
-| 🗅️ Unique cloners | 281 | 7025.0% |
+| 🗅️ Unique cloners | 272 | 6800.0% |
 | 📥 Downloads | 0 | 0.0% |
 
 ### 📞 Referrers
@@ -1859,7 +1858,7 @@ Quick navigation to repository statistics:
 
 > ℹ️ This is ChromIQ's Homebrew tap: it has no downloads of its own. Homebrew clones it when someone installs ChromIQ with brew and fetches it again on updates, so the number of different cloners in the last 14 days is a rough indicator of how many machines use the Homebrew install. It is not a download count, and machines that have not run brew lately do not show. ChromIQ's release workflow also clones it once per release. The Homebrew downloads themselves are counted under ChromIQ (Homebrew).
 
-**Different cloners in the last 14 days:** 86 (as of 2026-12-24; GitHub's own 14-day count, recorded daily from 2026-10-09 on)
+**Different cloners in the last 14 days:** 86 (as of 2026-12-25; GitHub's own 14-day count, recorded daily from 2026-10-09 on)
 
 ![downloads](https://img.shields.io/badge/downloads-0-212121) ![clones](https://img.shields.io/badge/clones-1388-2196F3) ![views](https://img.shields.io/badge/views-7-4CAF50) ![releases](https://img.shields.io/badge/releases-0-6f42c1)
 
@@ -1869,7 +1868,7 @@ Quick navigation to repository statistics:
 
 | Metric | This week | Last week | Change |
 |--------|-----------|-----------|--------|
-| Clones | 55 | 124 | ▼ -55.6% |
+| Clones | 42 | 134 | ▼ -68.7% |
 | Views | 1 | 1 | ▬ 0% |
 | Downloads | 0 | 0 | — |
 
@@ -1879,7 +1878,7 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 480 | 266 |
+| Last 30 Days | 438 | 242 |
 | Last 90 Days | 1388 | 766 |
 | Lifetime | 1388 | 766 |
 
@@ -1891,7 +1890,7 @@ Quick navigation to repository statistics:
 
 | Period | Total Clones | Unique Clones | Repeat Clones | Repeat % |
 |--------|--------------|----------------|----------------|----------|
-| Last 30 Days | 480 | 266 | 214 | 44.6% |
+| Last 30 Days | 438 | 242 | 196 | 44.7% |
 | Last 90 Days | 1388 | 766 | 622 | 44.8% |
 | Lifetime | 1388 | 766 | 622 | 44.8% |
 
@@ -1912,7 +1911,7 @@ Quick navigation to repository statistics:
 | Action | Count | Ratio to unique visitors |
 |--------|-------|--------------------------|
 | 👀 Unique visitors | 3 | — |
-| 🗅️ Unique cloners | 266 | 8866.7% |
+| 🗅️ Unique cloners | 242 | 8066.7% |
 | 📥 Downloads | 0 | 0.0% |
 
 ### 📞 Referrers
@@ -1957,7 +1956,7 @@ Quick navigation to repository statistics:
 | 30 days | all | **0** | 0 | 0 | 0 | 0 |
 | 30 days | stable | **0** | 0 | 0 | 0 | 0 |
 | 30 days | beta | **0** | 0 | 0 | 0 | 0 |
-| 90 days (76 days tracked) | all | **0** | 0 | 0 | 0 | 0 |
+| 90 days (77 days tracked) | all | **0** | 0 | 0 | 0 | 0 |
 | 90 days | stable | **0** | 0 | 0 | 0 | 0 |
 | 90 days | beta | **0** | 0 | 0 | 0 | 0 |
 
@@ -2076,7 +2075,7 @@ Quick navigation to repository statistics:
 | 30 days | all | **7** | 0 | 7 | 0 | 0 |
 | 30 days | stable | **7** | 0 | 7 | 0 | 0 |
 | 30 days | beta | **0** | 0 | 0 | 0 | 0 |
-| 90 days (76 days tracked) | all | **71** | 0 | 71 | 0 | 0 |
+| 90 days (77 days tracked) | all | **71** | 0 | 71 | 0 | 0 |
 | 90 days | stable | **71** | 0 | 71 | 0 | 0 |
 | 90 days | beta | **0** | 0 | 0 | 0 | 0 |
 
@@ -2167,7 +2166,7 @@ Quick navigation to repository statistics:
 
 | Metric | This week | Last week | Change |
 |--------|-----------|-----------|--------|
-| Clones | 8 | 171 | ▼ -95.3% |
+| Clones | 6 | 173 | ▼ -96.5% |
 | Views | 0 | 3 | ▼ -100.0% |
 | Downloads | 1 | 14 | ▼ -92.9% |
 
@@ -2177,7 +2176,7 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 330 | 109 |
+| Last 30 Days | 325 | 105 |
 | Last 90 Days | 1546 | 353 |
 | Lifetime | 1546 | 353 |
 
@@ -2189,7 +2188,7 @@ Quick navigation to repository statistics:
 
 | Period | Total Clones | Unique Clones | Repeat Clones | Repeat % |
 |--------|--------------|----------------|----------------|----------|
-| Last 30 Days | 330 | 109 | 221 | 67.0% |
+| Last 30 Days | 325 | 105 | 220 | 67.7% |
 | Last 90 Days | 1546 | 353 | 1193 | 77.2% |
 | Lifetime | 1546 | 353 | 1193 | 77.2% |
 
@@ -2199,7 +2198,7 @@ Quick navigation to repository statistics:
 
 | Period | Total | Unique |
 |--------|-------|--------|
-| Last 30 Days | 11 | 7 |
+| Last 30 Days | 7 | 6 |
 | Last 90 Days | 33 | 20 |
 | Lifetime | 33 | 20 |
 
@@ -2209,9 +2208,9 @@ Quick navigation to repository statistics:
 
 | Action | Count | Ratio to unique visitors |
 |--------|-------|--------------------------|
-| 👀 Unique visitors | 7 | — |
-| 🗅️ Unique cloners | 109 | 1557.1% |
-| 📥 Downloads | 53 | 757.1% |
+| 👀 Unique visitors | 6 | — |
+| 🗅️ Unique cloners | 105 | 1750.0% |
+| 📥 Downloads | 53 | 883.3% |
 
 ### 📞 Referrers
 
@@ -2231,7 +2230,7 @@ Quick navigation to repository statistics:
 
 | Period | Total Views | Unique Visitors | Repeat Visitors | Repeat % |
 |--------|-------------|-----------------|-----------------|----------|
-| Last 30 Days | 11 | 7 | 4 | 36.4% |
+| Last 30 Days | 7 | 6 | 1 | 14.3% |
 | Last 90 Days | 33 | 20 | 13 | 39.4% |
 | Lifetime | 33 | 20 | 13 | 39.4% |
 
@@ -2257,7 +2256,7 @@ Quick navigation to repository statistics:
 | 30 days | all | **53** | 19 | 17 | 17 | 0 |
 | 30 days | stable | **53** | 19 | 17 | 17 | 0 |
 | 30 days | beta | **0** | 0 | 0 | 0 | 0 |
-| 90 days (58 days tracked) | all | **242** | 83 | 82 | 77 | 0 |
+| 90 days (59 days tracked) | all | **242** | 83 | 82 | 77 | 0 |
 | 90 days | stable | **242** | 83 | 82 | 77 | 0 |
 | 90 days | beta | **0** | 0 | 0 | 0 | 0 |
 
@@ -2340,8 +2339,8 @@ Quick navigation to repository statistics:
 
 | Release | Published | Age | 🪟 | 🍎 | 🐧 | 🍺 | All downloads (incl. Homebrew) |
 |---------|-----------|-----|----|----|----|----|------------------------------|
-| v1.0.28 | 2026-12-14 | 11d | 5 | 2 | 2 | 0 | **9** |
-| v1.0.27 | 2026-12-14 | 11d | 2 | 2 | 2 | 0 | **6** |
+| v1.0.28 | 2026-12-14 | 12d | 5 | 2 | 2 | 0 | **9** |
+| v1.0.27 | 2026-12-14 | 12d | 2 | 2 | 2 | 0 | **6** |
 
 ### 📈 Interactive Charts
 
